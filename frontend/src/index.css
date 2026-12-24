@@ -1,0 +1,61 @@
+:root {
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #7FFF00;
+  --accent: #00FA9A;
+  --discount-high: #2E8B57;
+  --out-of-stock: #87CEEB;
+  --text-main: #000000;
+  --border-color: #333333;
+  --font-main: "Times New Roman", Times, serif;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: var(--font-main);
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  font-family: var(--font-main);
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-primary);
+}
+
+h1, h2, h3, p {
+  margin: 0;
+  color: var(--text-main);
+}
+
+button {
+  font-family: var(--font-main);
+  font-size: 16px;
+  cursor: pointer;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  padding: 8px 16px;
+  color: var(--text-main);
+  background-color: var(--accent);
+}
+
+button:hover {
+  filter: brightness(0.95);
+}
+
+input, select {
+  font-family: var(--font-main);
+  font-size: 16px;
+  padding: 8px 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+}

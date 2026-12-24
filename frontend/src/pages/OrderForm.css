@@ -1,0 +1,96 @@
+.order-form-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-primary);
+}
+
+.order-form-container {
+  width: 100%;
+  max-width: 760px;
+  margin: 24px auto 40px;
+  padding: 24px;
+  border: 2px solid var(--border-color);
+  border-radius: 6px;
+  background-color: var(--bg-primary);
+}
+
+.order-form-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.order-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+}
+
+.order-form-field label {
+  font-weight: 700;
+}
+
+.order-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.order-form-readonly {
+  background-color: #EEEEEE;
+  color: #333333;
+}
+
+.order-items-block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+}
+
+.order-item-row {
+  display: grid;
+  grid-template-columns: 1fr 110px auto;
+  gap: 10px;
+  align-items: center;
+}
+
+.order-item-add-btn {
+  align-self: flex-start;
+  background-color: var(--bg-primary);
+}
+
+.order-item-remove-btn {
+  background-color: #FFCDD2;
+  border-color: #B71C1C;
+  padding: 8px 12px;
+}
+
+.order-form-actions {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #CCCCCC;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.order-form-actions-right {
+  display: flex;
+  gap: 10px;
+}
+
+.order-form-cancel-btn {
+  background-color: var(--bg-primary);
+}
+
+.order-form-delete-btn {
+  background-color: #FFCDD2;
+  border-color: #B71C1C;
+  font-weight: 700;
+}

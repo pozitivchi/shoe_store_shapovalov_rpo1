@@ -1,0 +1,59 @@
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background-color: var(--bg-secondary);
+  border-bottom: 2px solid var(--border-color);
+  gap: 16px;
+}
+
+.app-header-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.app-header-back {
+  background-color: var(--bg-primary);
+  font-weight: 700;
+}
+
+.app-header-logo {
+  height: 48px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.app-header-title {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.app-header-user {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-align: right;
+}
+
+.app-header-user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.app-header-fullname {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.app-header-role {
+  font-size: 14px;
+}
+
+.app-header-logout {
+  background-color: var(--accent);
+  font-weight: 700;
+}
